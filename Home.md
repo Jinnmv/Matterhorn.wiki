@@ -1,2 +1,2 @@
 Welcome to the Matterhorn wiki!
-* Related links
+* Related links [[my internal link|related-links]]
