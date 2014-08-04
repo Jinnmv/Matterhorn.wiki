@@ -1,0 +1,1 @@
+* MongoDB hierarchical data storage approach http://docs.mongodb.org/manual/tutorial/model-tree-structures/#model-tree-structures-with-nested-sets
