@@ -14,3 +14,6 @@ https://developers.google.com/web/fundamentals/
 
 ## HTML5 Drag and drop
 http://www.html5rocks.com/en/tutorials/dnd/basics/
+
+## structured data Node module
+https://www.npmjs.org/package/node-tree-data
