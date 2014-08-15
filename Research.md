@@ -17,3 +17,4 @@ http://www.html5rocks.com/en/tutorials/dnd/basics/
 
 ## structured data Node module
 https://www.npmjs.org/package/node-tree-data
+http://stackoverflow.com/questions/8640823/what-javascript-tree-data-structures-are-available
