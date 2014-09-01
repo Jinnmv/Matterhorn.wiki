@@ -17,6 +17,8 @@
 * Socket.io;
 * Highlight.js;
 * jQuery;
+* Momentjs for TZ translation http://momentjs.com/timezone/
+
 ## UI
 * UI framework:
   * http://imperavi.com/kube/
