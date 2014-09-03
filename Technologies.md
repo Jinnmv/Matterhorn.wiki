@@ -6,9 +6,15 @@
   * node-watch - file system watcher; https://www.npmjs.org/package/node-watch
   * socketio - in future;
   * Passport - authentication; http://passportjs.org/
+  * marked
+  * search:
+    * https://www.npmjs.org/package/redis-search
+    * https://github.com/fergiemcdowall/search-index
+    * https://github.com/fergiemcdowall/forage
 
 ## Database
-* MongoDB
+  * MongoDB
+  * *Redis*
 
 # Client side
 ## Functional
