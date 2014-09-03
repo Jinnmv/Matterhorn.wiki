@@ -3,3 +3,4 @@
     * Diff;
 * Links;
 * Attachments;
+* LDAP integration;
