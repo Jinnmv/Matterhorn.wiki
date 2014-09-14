@@ -15,3 +15,7 @@ http://www.vinaysahni.com/best-practices-for-a-pragmatic-restful-api
 * 422 – Unprocessable Entity – Should be used if the server cannot process the enitity, e.g. if an image cannot be formatted or mandatory fields are missing in the payload.
 
 * 500 – Internal Server Error – API developers should avoid this error. If an error occurs in the global catch blog, the stracktrace should be logged and not returned as response.
+
+## API
+**/matterhorn/api/v0/mock**
+* **GET** - return mock json data 
