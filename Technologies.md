@@ -15,6 +15,7 @@
 ## Database
   * MongoDB
   * *Redis*
+  * *Riak*
 
 # Client side
 ## Functional
@@ -24,6 +25,7 @@
 * Highlight.js;
 * jQuery;
 * Momentjs for TZ translation http://momentjs.com/timezone/
+* http://www.editablegrid.net/ - Grids
 
 ## UI
 * UI framework:
