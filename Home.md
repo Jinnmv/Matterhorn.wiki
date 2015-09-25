@@ -4,3 +4,5 @@ Welcome to the Matterhorn wiki!
 * [[Modules|modules]]
 
 * [[API|api]]
+
+Logo: http://www.designmantic.com/
